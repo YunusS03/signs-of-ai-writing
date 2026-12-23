@@ -1,0 +1,10 @@
+{
+  "name": "signs-of-ai-writing",
+  "version": "1.0.0",
+  "description": "Checks text for signs of AI writing, says how sure anyone can be, and helps you write without them.",
+  "author": { "name": "YunusS03", "url": "https://github.com/YunusS03" },
+  "homepage": "https://github.com/YunusS03/signs-of-ai-writing",
+  "repository": "https://github.com/YunusS03/signs-of-ai-writing",
+  "license": "CC-BY-SA-4.0",
+  "keywords": ["ai-writing", "ai-detection", "writing", "editing", "chatgpt"]
+}

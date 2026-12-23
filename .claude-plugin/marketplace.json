@@ -1,0 +1,12 @@
+{
+  "name": "yunuss03",
+  "description": "Claude skills by YunusS03",
+  "owner": { "name": "YunusS03", "url": "https://github.com/YunusS03" },
+  "plugins": [
+    {
+      "name": "signs-of-ai-writing",
+      "source": "./",
+      "description": "Checks text for signs of AI writing, says how sure anyone can be, and helps you write without them."
+    }
+  ]
+}
